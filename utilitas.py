@@ -7,3 +7,6 @@ def format_hasil(operasi, a, b, hasil):
 def pangkat(a, b):
     return a ** b
 # Penulis: NUR AULIYAH ISMARANI
+
+def modulus(a, b):
+    return a % b
